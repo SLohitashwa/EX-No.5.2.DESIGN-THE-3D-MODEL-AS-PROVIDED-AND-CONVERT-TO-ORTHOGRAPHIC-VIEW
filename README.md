@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:04/12/2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -11,31 +11,22 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+Open auto desk fusion and create a rectangle of required dimentions 
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+Then exclude the rectangle and add another 4 rectangle of same and small size 
 
-### STEP-2:
-Select sketch option and choose create sketch
+then exclude at four size 
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
-
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
-
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+Then save file
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8be88a4b-04ed-4a09-a3a9-ab26099e5fce" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/600851c4-4404-4963-bc06-b40e0dea1472" />
+
 
 ## OUTPUT
+<img width="658" height="631" alt="image" src="https://github.com/user-attachments/assets/52533cc0-1ecb-4f9d-98ab-6055e4d29786" />
+<img width="1017" height="727" alt="image" src="https://github.com/user-attachments/assets/46b3c388-309c-46cf-a21e-c4955759a198" />
 
 
 ## RESULT:
